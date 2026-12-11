@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Project 3: The To-Do App — Solution</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="app.js" defer></script>
+  </head>
+  <body>
+    <main>
+      <h1>Task Manager</h1>
+      <p class="subtitle">State → Render mental model with Event Delegation</p>
+
+      <form id="todo-form">
+        <label for="task">New task</label>
+        <div class="input-row">
+          <input type="text" id="task" placeholder="What needs to be done?" autocomplete="off">
+          <button type="submit" id="add">Add Task</button>
+        </div>
+      </form>
+
+      <div class="filter-bar">
+        <span>Filter:</span>
+        <button type="button" class="filter active" data-filter="all">All</button>
+        <button type="button" class="filter" data-filter="active">Active</button>
+        <button type="button" class="filter" data-filter="done">Completed</button>
+      </div>
+
+      <ul id="list" aria-label="Task list"></ul>
+
+      <p id="count" class="count-bar" aria-live="polite">0 tasks remaining</p>
+    </main>
+  </body>
+</html>

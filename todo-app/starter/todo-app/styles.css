@@ -1,0 +1,13 @@
+body {
+  max-width: 60rem;
+  margin: 0 auto;
+  padding: 16px;
+  font-family: system-ui, sans-serif;
+  line-height: 1.6;
+  color: #1B2A41;
+}
+
+.done {
+  text-decoration: line-through;
+  color: #4A5568;
+}
